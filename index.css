@@ -1,0 +1,53 @@
+html {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Inter", sans-serif;
+}
+body {
+  text-align: center;
+}
+.password-box {
+  color: #10b981;
+  background-color: #1f2937;
+  padding: 50px;
+  width: 500px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+h4 {
+  color: grey;
+}
+span {
+  color: #10b981;
+}
+h2 {
+  color: whitesmoke;
+}
+button {
+  color: rgb(225, 217, 217);
+  background-color: #10b981;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+.passwords {
+  margin: 15px;
+  display: flex;
+  justify-content: center;
+}
+.password {
+  margin: 5px;
+  width: 175px;
+  background-color: #35455d;
+  padding: 5px;
+  border-radius: 4px;
+  cursor: initial;
+}
+#copy-desc {
+  margin: 15px;
+  font-size: 15px;
+  color: whitesmoke;
+}
